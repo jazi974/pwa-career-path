@@ -1,0 +1,34 @@
+{
+  "AI Engineer": {
+    "skills": ["Python", "Machine Learning", "Deep Learning", "Mathematics"],
+    "tools": ["TensorFlow", "PyTorch", "Jupyter Notebook"],
+    "roadmap": [
+      "Learn Python Programming",
+      "Study Machine Learning Basics",
+      "Understand Neural Networks",
+      "Practice Deep Learning Projects"
+    ]
+  },
+
+  "Data Analyst": {
+    "skills": ["SQL", "Statistics", "Data Visualization", "Data Cleaning"],
+    "tools": ["Python", "Power BI", "Excel", "Tableau"],
+    "roadmap": [
+      "Learn SQL for data querying",
+      "Study statistics and probability",
+      "Practice data visualization",
+      "Build dashboards using Power BI"
+    ]
+  },
+
+  "Business Analyst": {
+    "skills": ["Business Strategy", "Communication", "Requirement Analysis"],
+    "tools": ["Excel", "Power BI", "SQL"],
+    "roadmap": [
+      "Learn business process analysis",
+      "Improve communication skills",
+      "Understand data-driven decision making",
+      "Practice dashboard reporting"
+    ]
+  }
+}

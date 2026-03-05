@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Career Recommendation Result</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<!-- Chart.js library -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h2>Hello {{name}}!</h2>
+
+<h3>Your Recommended Career Path</h3>
+
+<h1>{{career}}</h1>
+
+<h3>Career Confidence: {{confidence}}%</h3>
+
+<h3>Recommended Skills</h3>
+<ul>
+{% for skill in skills %}
+<li>{{skill}}</li>
+{% endfor %}
+</ul>
+
+<h3>Tools to Learn</h3>
+<ul>
+{% for tool in tools %}
+<li>{{tool}}</li>
+{% endfor %}
+</ul>
+
+<h3>Learning Roadmap</h3>
+<ul>
+{% for step in roadmap %}
+<li>{{step}}</li>
+{% endfor %}
+</ul>
+
+<h3>Your Career Fit Scores</h3>
+
+<canvas id="careerChart" width="400" height="200"></canvas>
+
+<script>
+
+const aiScore = Number("{{ ai_score }}");
+const dataScore = Number("{{ data_score }}");
+const businessScore = Number("{{ business_score }}");
+
+const ctx = document.getElementById('careerChart').getContext('2d');
+
+new Chart(ctx, {
+    type: 'radar',
+    data: {
+        labels: ['AI', 'Data', 'Business'],
+        datasets: [{
+            label: 'Career Fit Score',
+            data: [aiScore, dataScore, businessScore],
+            backgroundColor: 'rgba(54, 162, 235, 0.2)',
+            borderColor: 'rgba(54, 162, 235, 1)',
+            borderWidth: 2
+        }]
+    },
+    options: {
+        responsive: true,
+        scales: {
+            r: {
+                beginAtZero: true
+            }
+        }
+    }
+});
+
+</script>
+
+<br><br>
+
+<a href="/">Try Again</a>
+
+</body>
+</html>

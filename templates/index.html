@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Career Path Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}">
+<meta name="theme-color" content="#4CAF50">
+</head>
+
+<body>
+    
+    <script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register("/static/service-worker.js")
+    .then(function() {
+      console.log("Service Worker Registered");
+    });
+}
+</script>
+
+<h1>AI Career Path Recommender</h1>
+
+<form action="/recommend" method="POST">
+
+<label>Enter your name:</label><br>
+<input type="text" name="name" required><br><br>
+
+<label>Select your interest:</label><br>
+
+<select name="interest">
+<option value="AI">Artificial Intelligence</option>
+<option value="Data">Data Science</option>
+<option value="Business">Business Analytics</option>
+</select>
+
+<br><br>
+
+<label>Do you enjoy programming?</label><br>
+<select name="programming">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select>
+
+<br><br>
+
+<label>Do you like analyzing data?</label><br>
+<select name="analysis">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select>
+
+<br><br>
+
+<label>Do you enjoy business strategy and management?</label><br>
+<select name="business">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select>
+
+<br><br>
+<label>Do you enjoy solving complex problems?</label><br>
+<select name="problem_solving">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select><br><br>
+
+<label>Are you interested in statistics?</label><br>
+<select name="statistics">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select><br><br>
+
+<label>Do you enjoy working with large datasets?</label><br>
+<select name="datasets">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select><br><br>
+
+<label>Do you like building intelligent systems?</label><br>
+<select name="ai_interest">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select><br><br>
+
+<label>Do you enjoy business decision making?</label><br>
+<select name="decision">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select><br><br>
+
+<label>Do you like data visualization?</label><br>
+<select name="visualization">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select><br><br>
+
+<label>Are you comfortable with coding?</label><br>
+<select name="coding">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select><br><br>
+
+<button type="submit">Get Recommendation</button>
+
+</form>
+
+</body>
+</html>
